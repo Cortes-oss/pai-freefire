@@ -1,0 +1,33 @@
+body {
+  background-color: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 25px;
+}
+
+h1 {
+  color: #ff3333;
+  font-size: 32px;
+  text-transform: uppercase;
+}
+
+h2 {
+  color: orange;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+a {
+  display: inline-block;
+  background-color: #ff3333;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
